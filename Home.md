@@ -15,3 +15,8 @@
 Segue o link do nosso protótipo inicial da nossa aplicação. 
 <br>
 https://www.figma.com/community/file/1002319898036802693/PSW-GRUPO-7
+<br>
+<a href="https://www.figma.com/community/file/1002319898036802693/PSW-GRUPO-7">LINK DO PROTÓTIPO<a>
+
+
+
