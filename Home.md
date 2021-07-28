@@ -6,7 +6,7 @@
 <hr>
 1.3.	 Primeiro as empresas já têm que estar cadastradas para dispor das funcionalidades de criação de evento. As organizadoras podem atribuir a eles: valores de ingressos, quantidade máxima de participantes, data de início do evento, data de início de venda do ingresso, entre outros. Como vamos ser uma plataforma que centraliza todos os eventos, o usuário tem a facilidade de achar e comprar seus ingressos dos seus eventos desejados.
 <hr>
-1.4.
+1.4. 21 casos de uso no total.
 <br> 
 <img src="https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-7-psw/blob/main/use_case.png">
 <hr>
