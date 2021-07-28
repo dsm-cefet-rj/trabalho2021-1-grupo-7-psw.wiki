@@ -11,6 +11,7 @@
 <img src="https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-7-psw/blob/main/use_case.png">
 <hr>
 1.5 – Empresa, Usuário, Evento, Produto
+<hr>
 2.
 Segue o link do nosso protótipo inicial da nossa aplicação. 
 <br>
