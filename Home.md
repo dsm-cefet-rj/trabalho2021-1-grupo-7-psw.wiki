@@ -12,13 +12,14 @@ Primeiro as empresas já têm que estar cadastradas para dispor das funcionalida
 ***
 # Definição dos casos de uso
 21 casos de uso no total.
-<br> 
-<img src="https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-7-psw/blob/main/use_case.png">
+
+![](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-7-psw/blob/main/use_case.png)
 ***
-#Entidades de domínio
+# Entidades de domínio
 Empresa, Usuário, Evento, Produto
 
-2.
+***
+# Telas
 Segue o link do nosso protótipo inicial da nossa aplicação. 
 <br>
 https://www.figma.com/community/file/1002319898036802693/PSW-GRUPO-7
