@@ -1,4 +1,4 @@
-1.	Iremos desenvolver uma aplicação que envolve criação e compra de eventos. A ideia é muito similar ao ingresso.com.
+1.Iremos desenvolver uma aplicação que envolve criação e compra de eventos. A ideia é muito similar ao ingresso.com.
 <hr>
 1.1.	 IngressosHub do ponto de vista da empresa, o nosso software vai facilitar a criação de eventos e intermediar a compra dos ingressos entre os usuários e empresa.
 <hr>
