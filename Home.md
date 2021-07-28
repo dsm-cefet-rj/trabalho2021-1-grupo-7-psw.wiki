@@ -1,7 +1,7 @@
 # Projeto a ser desenvolvido
 Iremos desenvolver uma aplicação que envolve criação e compra de eventos. A ideia é muito similar ao ingresso.com.
 ***
-# Nome de usuário e declaração de propósito
+# Nome de sistema e declaração de propósito
 IngressosHub. Do ponto de vista da empresa, o nosso software vai facilitar a criação de eventos e intermediar a compra dos ingressos entre os usuários e empresa.
 ***
 # Business case
