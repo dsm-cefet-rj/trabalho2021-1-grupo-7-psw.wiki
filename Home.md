@@ -1,3 +1,36 @@
+# Matriz CRUD
+|Funcionalidades/Entidades| Empresa | Usuário | Evento | Produto comercializado |
+|---|:---:|:---:|:---:|:---:|
+|Manter eventos| CR||CRUD||
+|Manter produtos comercializados| CR||CRUD|
+|Ver relatório de vendas| R||RU|RU|
+|Pesquisar os eventos disponíveis| CR|CR|RD|RD|
+|Ver detalhes do evento |CR|R|RU|R|
+|Favoritar evento| CR|CR|R|R|
+|Ver eventos favoritos| R |R|RU|RU|
+|Ver eventos comprados| R|R|RU|RU|
+|Reservar evento| CR|CR|CRUD|R|
+|Reservar produtos comercializados| CR|CR|R|CRUD|
+
+# Matriz Perfil x Funcionalidade
+|Funcionalidades/Perfil| Criar cadastro | Criar evento | Ver relatório de vendas | Consultar todos os eventos disponíveis | Ver eventos favoritos| Reservar evento| Cancelar evento| Reservar lanches| Ver detalhes do evento| Favoritar eventos| Ver seus ingressos/Relatório de compra |salvar/editar/excluir evento| Reservar lanche | Manter lanches|
+|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+|Usuários| X|||X|X|X|X||X|X|X||X|
+|Empresa| X|X|X|X|||X|X|X|||X||X|
+
+# Priorização dos requisitos:
+|1- Reservar evento|
+|:---:|
+|2- Reservar produtos|
+|3- Cadastrar eventos|
+|4- Cadastrar produtos|
+|5- Consultar todos os eventos reservados|
+|6- Cancelar Evento reservado|
+|7- Ver relatório de vendas|
+|8- Ver detalhes do evento|
+|9- Favoritar eventos|
+|10- Ver eventos favoritos|
+
 # Projeto a ser desenvolvido
 Iremos desenvolver uma aplicação que envolve criação e compra de eventos. A ideia é muito similar ao ingresso.com.
 ***
