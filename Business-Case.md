@@ -15,3 +15,23 @@ Riscos:
 * Falta de adesão dos produtores com a plataforma, por falta de conhecimento ou por não concordarem com o pagamento da taxa.
 * Falta de investimentos, que serão necessários, pois levará um certo tempo
 * Número de eventos reduzidos devido à pandemia do Covid-19.
+
+<details><summary>ref</summary>
+
+* https://www.businessofapps.com/ads/cpi/research/cost-per-install/
+* https://www.businessofapps.com/ads/app-installs/
+* https://www.wordstream.com/blog/ws/2017/07/05/online-advertising-costs
+* https://www.similarweb.com/website/ticketmaster.com/#overview
+* https://www.owler.com/company/ticketswap
+* https://www.crunchbase.com/organization/viagogo/technology
+* https://themindstudios.com/blog/mobile-app-development-team/
+* https://www.devteam.space/blog/how-many-people-does-it-take-to-create-a-successful-mobile-application/
+* https://www.educamaisbrasil.com.br/cursos-e-faculdades/desenvolvimento-mobile/salario-de-desenvolvedor-mobile-carreira
+* https://www.educamaisbrasil.com.br/cursos-e-faculdades/desenvolvimento-back-end/salario-do-desenvolvedor-back-end-salario
+* https://querobolsa.com.br/carreiras-e-profissoes/devops
+* https://www.educamaisbrasil.com.br/cursos-e-faculdades/design-grafico/salario-de-designer-grafico-carreira
+* https://www.educamaisbrasil.com.br/cursos-e-faculdades/relacoes-publicas/salario-de-profissional-de-relacoes-publicas
+* https://www.dicionariofinanceiro.com/valor-presente-liquido/
+
+
+</details>
