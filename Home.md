@@ -1,63 +1,15 @@
-# Matriz CRUD
-|Funcionalidades/Entidades| Empresa | Usuário | Evento | Produto comercializado |
-|---|:---:|:---:|:---:|:---:|
-|Manter eventos| CR||CRUD||
-|Manter produtos comercializados| CR||CRUD|
-|Ver relatório de vendas| R||RU|RU|
-|Pesquisar os eventos disponíveis| CR|CR|RD|RD|
-|Ver detalhes do evento |CR|R|RU|R|
-|Favoritar evento| CR|CR|R|R|
-|Ver eventos favoritos| R |R|RU|RU|
-|Ver eventos comprados| R|R|RU|RU|
-|Reservar evento| CR|CR|CRUD|R|
-|Reservar produtos comercializados| CR|CR|R|CRUD|
+# **Olá e bem-vindo ao IngressoHub** <img align= "center" alt="logo" src=https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Hi.gif width="45">
+[<div style="text-align:center"><img src="https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-7-psw/blob/caio_branch/frontend/src/assets/img/logo.png" > </div>](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-7-psw)
 
-# Matriz Perfil x Funcionalidade
-|Funcionalidades/Perfil| Criar cadastro | Criar evento | Ver relatório de vendas | Consultar todos os eventos disponíveis | Ver eventos favoritos| Reservar evento| Cancelar evento| Reservar lanches| Ver detalhes do evento| Favoritar eventos| Ver seus ingressos/Relatório de compra |salvar/editar/excluir evento| Reservar lanche | Manter lanches|
-|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-|Usuários| X|||X|X|X|X||X|X|X||X|
-|Empresa| X|X|X|X|||X|X|X|||X||X|
+# **Mas o que é o IngressoHub ?** <img align= "center" src=https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/hmm.gif width="40">
 
-# Priorização dos requisitos:
-|1- Reservar evento|
-|:---:|
-|2- Reservar produtos|
-|3- Cadastrar eventos|
-|4- Cadastrar produtos|
-|5- Consultar todos os eventos reservados|
-|6- Cancelar Evento reservado|
-|7- Ver relatório de vendas|
-|8- Ver detalhes do evento|
-|9- Favoritar eventos|
-|10- Ver eventos favoritos|
+### Somos uma empresa feita por um grupo de estudantes do CEFET-RJ apaixonados por eventos em geral. Por isso, pensamos e criamos a IngressoHub com o pensamento de compartilhar essa paixão por eventos com outras pessoas.
+### Oferecendo ferramentas seguras e eficazes, além de soluções inteligentes que irão revolucionar a forma como empresas criam e administram seus eventos.  
+### Juntamos a inovação do e-commerce com a paixão por eventos e focamos na realização do negócio que nos move todos os dias: a cultura.
+### Dê uma olhada nos eventos disponíveis no [IngressoHub](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-7-psw) e adquira agora a sua reserva pra aquele evento/filme que tanto esperava acontecer.
+### Não arrisque comprar o ingresso no local e seja o primeiro a reservar um lugar no seu evento favorito pelo [IngressoHub](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-7-psw).<img align= "center" src=https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Medal.gif width="45">
+# Eae vamos viver essa aventura juntos ?<img src=https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/coin.gif align="center" width="45">
+[<img src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Mario_Gameplay.gif" width="100%"/>](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-7-psw)
 
-# Projeto a ser desenvolvido
-Iremos desenvolver uma aplicação que envolve criação e compra de eventos. A ideia é muito similar ao ingresso.com.
-***
-# Nome de sistema e declaração de propósito
-IngressosHub. Do ponto de vista da empresa, o nosso software vai facilitar a criação de eventos e intermediar a compra dos ingressos entre os usuários e empresa.
-***
-# Business case
-As organizadoras de eventos necessitam de uma plataforma que centralize as informações para reduzir o esforço necessário relacionado a criação de um sistema de vendas e da divulgação. A empresa se cadastra em nosso site e a seguir liberamos a funcionalidade de criar eventos. Com esta funcionalidade a organizadora pode criar seus eventos, também é gerado um pequeno relatório das vendas. Os usuários podem visualizar os eventos que estão disponíveis, seus eventos favoritos e eventos que já compraram. 
-***
-# Processo de negócio principal
-Primeiro as empresas já têm que estar cadastradas para dispor das funcionalidades de criação de evento. As organizadoras podem atribuir a eles: valores de ingressos, quantidade máxima de participantes, data de início do evento, data de início de venda do ingresso, entre outros. Como vamos ser uma plataforma que centraliza todos os eventos, o usuário tem a facilidade de achar e comprar seus ingressos dos seus eventos desejados.
-***
-# Definição dos casos de uso
-21 casos de uso no total.
-
-![](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-7-psw/blob/main/use_case.png)
-***
-# Entidades de domínio
-Empresa, Usuário, Evento, Produto
-
-***
-# Telas
-Segue o link do nosso protótipo inicial da nossa aplicação. 
-<br>
-https://www.figma.com/community/file/1002319898036802693/PSW-GRUPO-7
-<br>
-<a href="https://www.figma.com/community/file/1002319898036802693/PSW-GRUPO-7">LINK DO PROTÓTIPO<a>
-
-
-
+# Redes sociais:
+[<img align="left" src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Instagram.svg" width="50">](https://www.instagram.com/caio_abreu/)[<img align="left" src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Twitter.svg" width="50">](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-7-psw)[<img align="left" src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Gmail.svg" width="50">](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-7-psw)[<img align="left" src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Linkedin.svg" width="50">](https://github.com/dsm-cefet-rj/trabalho2021-1-grupo-7-psw)
