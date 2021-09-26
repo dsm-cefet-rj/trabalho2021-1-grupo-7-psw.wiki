@@ -1,5 +1,5 @@
 # WBS (EAP)
-![EAP](https://user-images.githubusercontent.com/81327961/130482935-7a9e2d43-932a-42ec-ab16-261135563589.png)
+![image](https://user-images.githubusercontent.com/81327961/134826959-f601354a-81d8-40a1-9376-47203247c679.png)
 
 # Cronograma
 
